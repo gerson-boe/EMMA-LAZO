@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #f6c1ff, #c77dff, #9d4edd);
+  height: 100vh;
+}
+
+/* BLOQUEO */
+#pantalla-bloqueo {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+#pantalla-bloqueo input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin: 10px;
+}
+
+#pantalla-bloqueo button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #ff8fab;
+  cursor: pointer;
+}
+
+#error {
+  color: #ffe066;
+}
+
+/* APP */
+.oculto {
+  display: none;
+}
+
+header {
+  background: #ffb3d9;
+  padding: 10px;
+  text-align: center;
+}
+
+nav button {
+  margin: 5px;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 15px;
+  background: #e0aaff;
+  cursor: pointer;
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  height: 60vh;
+}
+
+#contenido {
+  width: 70%;
+  background: rgba(255,255,255,0.8);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+
+footer {
+  text-align: center;
+  background: #ffc8dd;
+  padding: 10px;
+}
+
+@keyframes flotar {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+#mascota {
+  width: 192px;
+  height: 192px;
+
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  position: absolute;
+  pointer-events: none;
+  z-index: 9999;
+}
+.burbuja {
+  position: fixed;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 12px;
+  padding: 6px 10px;
+  font-size: 14px;
+  font-family: monospace;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.oculto {
+  display: none;
+}

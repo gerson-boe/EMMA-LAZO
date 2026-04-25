@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Emma clara lazo layme</title> <!-- TAREA -->
+  <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+
+<!-- PANTALLA DE ENTRADA -->
+<div id="pantalla-bloqueo">
+  <h1>🐱 Bienvenido al mundo gatuno</h1>
+  <p>Para entrar, responde:</p>
+  <input type="text" id="nombre" placeholder="¿Cuál es tu nombre?">
+  <button onclick="verificarNombre()">Entrar</button>
+  <p id="error"></p>
+</div>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div id="app" class="oculto">
+
+  <header>
+    <h2>🌸 Mundo Gatuno 🌸</h2>
+    <nav>
+      <a  href="paginas/privacidad.html">
+      <button >JUEGO PRIVACIDAD</button>
+      </a>
+      <a href="paginas/venganza.html">
+      <button>JUEGO VENGANZA</button>
+      </a>
+      <a href ="paginas/mouse.html">
+      <button>MOUSE</button>
+      </a>
+      <a href ="paginas/creditos.html">
+      <button>CREDITOS UWU</button>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="contenido">
+      <h3>Has entrado al reino 🐾</h3>
+      <p>Explora con cuidado… UwU.</p>
+    </div>
+
+    <div id="mascota"></div>
+    <div id="burbuja" class="burbuja oculto"></div>
+  </main>
+
+  <footer>
+    <p>✨ Bienvenido al mundo gatuno ✨</p>
+  </footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>  

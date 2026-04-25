@@ -1,0 +1,106 @@
+*{
+ margin: 10px;
+ padding: 10px;
+
+}
+body{
+    background-color: brown;
+}
+.padre{
+    background-color: aqua;
+    width: 70rem;
+    height: 70rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+.hijos1{
+    background-image: url(../imagenes/aesthetic;\ henry\ creel\ as\ the\ cheshire\ cat\ _\ stranger\ things\ _\ alice\ in\ wonderland\ ⋆˚࿔.jfif) ;
+    background-size: cover; /* la img cubre todo el espacio */
+    background-position: center;
+    background-repeat: no-repeat;/* no repite */
+    width: 30rem;
+    height: 30rem;
+    flex-shrink: 0;
+
+}
+.hijos2{
+    background-image: url(../imagenes/Cheshire\ Cat.jfif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 30rem;
+    height: 30rem;
+    flex-shrink: 0;
+}
+.nietos1{
+
+    background-color: rgb(153, 0, 255);
+    width: 100px;
+    height: 100px;
+    animation: mover 2s infinite alternate;
+}
+.nietos2{
+
+    background-color: chartreuse;
+    width: 100px;
+    height: 100px;
+    animation: mover 2s infinite alternate;
+    animation-delay: 2s;/* empieza luego*/
+}
+.nietos3{
+
+    background-color: rgb(203, 70, 230);
+    width: 100px;
+    height: 100px;
+    animation: mover 2s infinite alternate;
+    animation-delay: 4s; /* empieza despues */
+}
+.nietos4{
+
+    background-color: rgb(235, 104, 52);
+    width: 100px;
+    height: 100px;
+    animation: mover 2s infinite alternate;
+}
+.nietos5{
+
+    background-color: rgb(201, 148, 231);
+    width: 100px;
+    height: 100px;
+    
+    animation: mover 2s infinite alternate;
+    animation-delay: 2s;
+}
+.nietos6{
+
+    background-color: rgb(236, 75, 89);
+    width: 100px;
+    height: 100px;
+    animation: mover 2s infinite alternate;
+    animation-delay: 4s;
+}
+
+@keyframes mover{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(400px);
+    }
+}
+.nietos1 pre,
+.nietos2 pre,
+.nietos3 pre,
+.nietos4 pre,
+.nietos5 pre,
+.nietos6 pre{
+    font-size: 30px;
+}
+.hijo3{
+    background-image: url(../imagenes/aesthetic;\ henry\ creel\ as\ the\ cheshire\ cat\ _\ stranger\ things\ _\ alice\ in\ wonderland\ ⋆˚࿔.jfif) ;
+    align-self: flex-end;
+    flex-wrap: wrap;
+    width: 45rem;
+    height: 20rem;
+
+}

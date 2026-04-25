@@ -1,0 +1,140 @@
+
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>VENGANZA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("../imagenes/estrellitass.gif");
+  background-repeat: repeat;
+  background-size: 500px;
+  font-family: 'Press Start 2P', cursive;
+  color: #fff;
+  text-align: center;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.8);
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 18px;
+  color: #ff4df0;
+  margin-bottom: 30px;
+  text-shadow: 3px 3px #000;
+}
+
+.pregunta {
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 700px;
+  border: 3px solid #ff00ff;
+  background: rgba(255,0,255,0.1);
+}
+
+.pregunta input {
+  margin-top: 15px;
+  padding: 8px;
+  width: 80%;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+}
+
+img {
+  width: 300px;
+  max-width: 80%;
+  margin: 40px auto;
+  display: block;
+  border: 3px solid white;
+}
+
+button {
+  margin-top: 40px;
+  padding: 15px 30px;
+  font-family: 'Press Start 2P', cursive;
+  background: #ff00ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00ffff;
+  color: black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>🌟 HOLAS 🌟<br>Bienvenido al mundo estrella ✨<br>Vamos a hacer preguntas...</h1>
+
+
+<form id="formulario">
+
+<div class="pregunta">1️⃣ 🤔 ¿Por qué viniste a esta página?
+<br><input type="text" name="p1"></div>
+
+<div class="pregunta">2️⃣  ¿Te gusta Goku?
+<br><input type="text" name="p2"></div>
+
+<div class="pregunta">3️⃣ 🌙 ¿Eres mujer o hombre?
+<br><input type="text" name="p3"></div>
+
+<div class="pregunta">4️⃣ 🕶 Dime cómo te llamas en verdad
+<br><input type="text" name="p4"></div>
+
+<div class="pregunta">5️⃣ 💻 ¿Qué crees que le falta a la página?
+<br><input type="text" name="p5"></div>
+
+<div class="pregunta">6️⃣ 😶 ¿Odias a las personas?
+<br><input type="text" name="p6"></div>
+
+<div class="pregunta">7️⃣ 🎵 ¿Cuál es tu música favorita?
+<br><input type="text" name="p7"></div>
+
+<div class="pregunta">8️⃣ ❤️ ¿como se llama tu mascota?
+<br><input type="text" name="p8"></div>
+
+<div class="pregunta">9️⃣ 🌎 ¿te quisiste morir alguna vez ?
+<br><input type="text" name="p9"></div>
+
+<div class="pregunta">🔟 ⭐ TE GUSTA TU VIDA?
+<br><input type="text" name="p10"></div>
+
+<button type="submit">💾 GUARDAR RESPUESTAS 💾</button>
+
+</form>
+
+</div>
+
+<script>
+document.getElementById("formulario").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const datos = new FormData(this);
+
+  fetch("https://script.google.com/macros/s/AKfycbxjH_CeE66XztWJe5qdeXn4J8F1lhsq-7VH980Dd_lhRf3Pk4d3pC_QW_F3_b3-j3_M/exec", {
+    method: "POST",
+    body: datos
+  })
+  .then(res => res.text())
+  .then(data => {
+    alert("✨ ME caes mal!!✨");
+  })
+  .catch(err => console.error("Error:", err));
+});
+</script>
+
+</body>
+</html>   
